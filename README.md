@@ -371,6 +371,7 @@ Curated from the [Founders Kit](https://github.com/avinash201199/founders-kit) f
 ### Fundraise
 - [YC: A Guide to Seed Fundraising](https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising) · [YC SAFE documents](https://www.ycombinator.com/documents) · [How to Raise Money](https://howtoraise.money/) · [Options vs. Cash](https://danluu.com/startup-options/)
 - Decks: [30 Legendary Pitch Decks](https://slidebean.com/pitch-deck-examples) · [Beautiful.ai](https://www.beautiful.ai/) · [Canva](https://www.canva.com/)
+- [Pitch deck submission guide](https://creditable.vc/where-to-send-a-pitch-deck) - Compare the optional deck at Front Row Ventures for student founders with the shareable deck link and file limit at MaRS IAF for Ontario teams. Check each fund's application before sending.
 - Programs: [Y Combinator](https://www.ycombinator.com/) · [accelerator.directory](https://accelerator.directory/)
 
 ### Build
