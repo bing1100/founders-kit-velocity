@@ -109,9 +109,12 @@ Events with a date in the next 90 days, read from velocityincubator.com by [velo
 
 | Date | Event | Sign up |
 |---|---|---|
-| Mon Nov 16, 2026 | [The Co-op Workplace Simulation by Velocity](https://www.velocityincubator.com/programs-events/velocity-co-op-innovation-challenge) | [Sign up](https://airtable.com/appsLpsmcadbUEjvA/pagazyQHGqQcAlgml/form) |
+| Mon Jan 4, 2027 | [Lab2Market Launch Ontario - Spring 2027](https://www.velocityincubator.com/programs-events/lab2market) | [Sign up](https://www.velocityincubator.com/programs-events/lab2market) |
+| Tue Jan 12, 2027 | [Velocity Campus Ambassador](https://www.velocityincubator.com/programs-events/velocity-campus-ambassador) | [Sign up](https://form.fillout.com/t/t3SWncgKrFus) |
+| Thu Jan 14, 2027 | [Velocity Innovation Open House](https://www.velocityincubator.com/programs-events/innovation-open-house-mixer) | [Sign up](https://airtable.com/appsLpsmcadbUEjvA/pagoEL5hQkufkczD8/form) |
+| Mon Feb 8, 2027 | [The Co-op Workplace Simulation by Velocity](https://www.velocityincubator.com/programs-events/velocity-co-op-innovation-challenge) | [Sign up](https://airtable.com/appsLpsmcadbUEjvA/pagQjJHhtnLG7FvTO/form) |
 
-_Last changed: 2026-11-05_
+_Last changed: 2026-12-15_
 <!-- velocity-radar:end -->
 
 ### Happening Now
